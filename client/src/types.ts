@@ -1,7 +1,7 @@
 export type PlayerId='p1'|'p2';
 export interface Rect{x:number;y:number;w:number;h:number}
 export interface InputState{left:boolean;right:boolean;jump:boolean}
-export interface PlayerState extends Rect{id:PlayerId;connected:boolean;atExit:boolean}
+export interface PlayerState extends Rect{id:PlayerId;vx:number;vy:number;onGround:boolean;connected:boolean;atExit:boolean}
 export interface DoorState{id:string;open:boolean}
 export interface ButtonState{id:string;pressed:boolean}
 export interface KeyState{id:string;collected:boolean}
